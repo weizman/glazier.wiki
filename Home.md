@@ -1,8 +1,8 @@
 # Let Glazier <img width=20 src="https://github.githubassets.com/images/icons/emoji/unicode/1fa9f.png"/> Install Your New Windows! 
 
-* *Read this on [github wiki](https://github.com/weizman/glazier/wiki/)* 📖 
-
 > register to the creation event of any newborn window in the webpage
+
+* *Read this on [github wiki](https://github.com/weizman/glazier/wiki/)* 📖 
 
 With `Glazier` you can for the first time manipulate any new window that comes to life
 within the webpage, and by that can determine how windows will be installed when created.
