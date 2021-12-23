@@ -2,7 +2,7 @@
 
 > register to the creation event of any newborn window in the webpage
 
-* *Read this on [github wiki](https://github.com/weizman/glazier/wiki/)* 📖 
+* *Read this on [github wiki](https://github.com/weizman/glazier/wiki/)* 📖 , *browse source code [repo](https://github.com/weizman/glazier)* 👨‍💻 
 
 With `Glazier` you can for the first time manipulate any new window that comes to life
 within the webpage, and by that can determine how windows will be installed when created.
