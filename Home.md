@@ -248,7 +248,7 @@ DOM tree, strip down any onload attributes that might be used to manipulate that
 and then right after letting the real call modify the real DOM - take that newborn window 
 and hook it as well (see [html.js](https://github.com/weizman/glazier/blob/main/src/html.js)).
 
-### open API
+### open
 
 This one is simple. Anyone can create a new window by simply calling `open` API:
 
