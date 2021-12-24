@@ -1,6 +1,6 @@
 # Let Glazier <img width=20 src="https://github.githubassets.com/images/icons/emoji/unicode/1fa9f.png"/> Install Your New Windows! 
 
-> register to the creation event of any newborn window in the webpage
+### *register to the creation event of any newborn window in the webpage*
 
 * *Read this on [github wiki](https://github.com/weizman/glazier/wiki/)* 📖 , *browse source code [repo](https://github.com/weizman/glazier)* 👨‍💻 
 
