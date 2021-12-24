@@ -17,6 +17,7 @@ Here's why this is important, and why this was never solved before:
     * [listeners](#listeners)
     * [attributes](#attributes)
     * [html](#html)
+    * [open](#open)
     * [natives](#natives)
 * [Contribute](#contribute)
     * [Support](#support)
