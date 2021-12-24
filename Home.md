@@ -245,7 +245,18 @@ This is much harder to hook, because realizing there's a frame hidden in that
 string can be very tricky. The idea here is to turn that html string into an actual
 DOM tree, strip down any onload attributes that might be used to manipulate that frame,
 and then right after letting the real call modify the real DOM - take that newborn window 
-and hook it as well (see [html.js](https://github.com/weizman/glazier/blob/main/src/html.js))
+and hook it as well (see [html.js](https://github.com/weizman/glazier/blob/main/src/html.js)).
+
+### open API
+
+This one is simple. Anyone can create a new window by simply calling `open` API:
+
+```javascript
+open("").alert.call(window, this.window !== window.top);
+```
+
+Hooking that is very straight forward, simply handle the new window 
+that is born out of this action before returning it (see [open.js](https://github.com/weizman/glazier/blob/main/src/open.js)).
 
 ### natives
 
