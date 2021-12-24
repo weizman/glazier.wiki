@@ -22,7 +22,8 @@ Here's why this is important, and why this was never solved before:
     * [Support](#support)
     * [Performance](#performance)
     * [Security](#security)
-    * [help](#help)
+    * [Tests](#tests)
+    * [Help](#help)
 
 ## The Evolution of Code Execution in Websites
 
